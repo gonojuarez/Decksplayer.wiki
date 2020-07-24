@@ -1,5 +1,5 @@
 # Welcome to the Decksplayer wiki!
-**Decksplayer is my first project which I start to program.**
-**I think all the people who program use different kinds of ways to learn about that.**
-**Decksplayer was my first project where I grow up.**
-**All this way is very important because I can show my knowledge At this time.**
+**Decksplayer was my first project where I started to program.**<br>
+**I think all the people who program use different kinds of ways to learn about that.**<br>
+**Decksplayer was my first project where I grow up.**<br>
+**All this way is very important for me Because I can show my knowledge At this time.**
